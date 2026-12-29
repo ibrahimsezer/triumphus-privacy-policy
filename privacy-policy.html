@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Triumphus Music Player</title>
+  <meta name="description" content="Privacy Policy for Triumphus Offline Music Player. 100% offline-first, ad-free, and privacy-focused." />
+  <meta name="theme-color" content="#121212" />
+  <style>
+    :root {
+      --bg-deep: #121212;
+      --bg-card: rgba(30, 30, 34, 0.72);
+      --border: rgba(255, 255, 255, 0.09);
+      --lava-red: #FF4500;
+      --lava-orange: #FF6B00;
+      --cyan-teal: #00E5FF;
+      --text-high: #FFFFFF;
+      --text-med: rgba(255, 255, 255, 0.76);
+      --text-low: rgba(255, 255, 255, 0.48);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg-deep);
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(255, 107, 0, 0.16), transparent 42%),
+        radial-gradient(circle at 88% 18%, rgba(0, 229, 255, 0.10), transparent 38%),
+        radial-gradient(circle at 50% 95%, rgba(255, 69, 0, 0.10), transparent 48%);
+      color: var(--text-high);
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 32px 16px 64px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-high);
+    }
+
+    .brand-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, rgba(255, 69, 0, 0.22), rgba(255, 107, 0, 0.12));
+      border: 1px solid rgba(255, 107, 0, 0.42);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--lava-orange);
+      box-shadow: 0 4px 18px rgba(255, 69, 0, 0.22);
+    }
+
+    .brand-text h1 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text-low);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-med);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: linear-gradient(135deg, var(--lava-red), var(--lava-orange));
+      color: #FFFFFF;
+      box-shadow: 0 2px 12px rgba(255, 69, 0, 0.35);
+    }
+
+    .hero-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 107, 0, 0.26);
+      border-radius: 24px;
+      padding: 32px;
+      margin-bottom: 20px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: rgba(0, 229, 255, 0.10);
+      color: var(--cyan-teal);
+      border: 1px solid rgba(0, 229, 255, 0.28);
+      margin-bottom: 14px;
+    }
+
+    .hero-card h2 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      margin-bottom: 8px;
+    }
+
+    .effective-date {
+      font-size: 0.88rem;
+      color: var(--text-low);
+      margin-bottom: 18px;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .summary-item {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+    }
+
+    .summary-item strong {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--lava-orange);
+      margin-bottom: 4px;
+    }
+
+    .summary-item p {
+      font-size: 0.82rem;
+      color: var(--text-med);
+      line-height: 1.45;
+    }
+
+    .section-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 28px;
+      margin-bottom: 14px;
+    }
+
+    .section-card h3 {
+      font-size: 1.12rem;
+      font-weight: 600;
+      color: var(--text-high);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: rgba(255, 107, 0, 0.16);
+      color: var(--lava-orange);
+      font-size: 0.82rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .section-card p,
+    .section-card li {
+      color: var(--text-med);
+      font-size: 0.95rem;
+    }
+
+    .section-card ul {
+      margin-top: 8px;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86em;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--cyan-teal);
+    }
+
+    a {
+      color: var(--lava-orange);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 32px;
+      color: var(--text-low);
+      font-size: 0.84rem;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    @media (max-width: 600px) {
+      .hero-card { padding: 22px; }
+      .section-card { padding: 20px; }
+      .hero-card h2 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">T</div>
+        <div class="brand-text">
+          <h1>Triumphus Music Player</h1>
+          <span>com.sezermind.triumphus</span>
+        </div>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button id="btn-en" class="lang-btn active" type="button" onclick="setLang('en')">English</button>
+        <button id="btn-tr" class="lang-btn" type="button" onclick="setLang('tr')">Türkçe</button>
+      </div>
+    </header>
+
+    <!-- ================= ENGLISH CONTENT ================= -->
+    <article id="content-en">
+      <section class="hero-card">
+        <div class="pill">100% Offline-First &amp; Ad-Free</div>
+        <h2>Privacy Policy</h2>
+        <p class="effective-date">Effective Date: December 28, 2026 &nbsp;•&nbsp; Developer: Sezermind (Ibrahim Sezer)</p>
+        <p style="color: var(--text-med);">
+          Welcome to <strong>Triumphus</strong> ("the App"). Your music library belongs strictly to you.
+          This Privacy Policy explains clearly how Triumphus handles local audio files, on-device settings,
+          and optional crash diagnostics.
+        </p>
+
+        <div class="summary-grid">
+          <div class="summary-item">
+            <strong>Local Playback Only</strong>
+            <p>Your music files, playlists, and listening history never leave your device.</p>
+          </div>
+          <div class="summary-item">
+            <strong>Zero Ads &amp; Trackers</strong>
+            <p>No advertising SDKs, no behavioral profiling, and no account sign-in required.</p>
+          </div>
+          <div class="summary-item">
+            <strong>Opt-In Crash Logs</strong>
+            <p>Anonymous crash reporting is turned off by default and controlled in Settings.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="section-num">1</span> Local Audio &amp; Storage Access</h3>
+        <p>Triumphus is engineered with a privacy-first, offline-first architecture:</p>
+        <ul>
+          <li><strong>Local Music Discovery:</strong> On Android, the App reads your local audio library through Android MediaStore solely to discover, organize, and play your music. On Desktop, the App scans only the music folders you explicitly select.</li>
+          <li><strong>Explicit Per-File Editing &amp; Deletion:</strong> When editing tags/lyrics or deleting an audio file on Android 11+, the App requests your explicit system-level consent per file via Android Scoped Storage (<code>MediaStore.createWriteRequest</code> and <code>MediaStore.createDeleteRequest</code>).</li>
+          <li><strong>On-Device Database Only:</strong> Custom playlists, favorites, listening history (Recently Played / Most Played), equalizer presets, playback resume position, library filters, and language preferences are stored strictly locally in an on-device SQLite database and are <strong>never</strong> uploaded to any server.</li>
+        </ul>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="section-num">2</span> Optional Crash Reporting (Opt-In)</h3>
+        <ul>
+          <li>Anonymous crash reporting (powered by <strong>Firebase Crashlytics</strong> on mobile) is <strong>disabled by default</strong>.</li>
+          <li>You can enable or disable Crash Reporting at any time via <strong>Settings &rarr; Privacy &amp; Legal &rarr; Crash Reporting</strong>.</li>
+          <li>Only when explicitly enabled are technical crash diagnostics (stack traces, device model, OS version, and app version) transmitted over encrypted HTTPS/TLS to help diagnose and resolve app crashes.</li>
+          <li>No personal information, user accounts, file names, or music library contents are ever collected.</li>
+        </ul>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="section-num">3</span> Permissions We Use &amp; Why</h3>
+        <ul>
+          <li><strong>Audio / Media Access (<code>READ_MEDIA_AUDIO</code> / legacy <code>READ_EXTERNAL_STORAGE</code>):</strong> Required to discover and play audio files stored on your device.</li>
+          <li><strong>Notifications &amp; Media Playback Foreground Service (<code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):</strong> Required to keep music playing smoothly in the background with lockscreen, notification, home-screen widget, and Android Auto controls.</li>
+          <li><strong>Internet (<code>INTERNET</code>):</strong> Used strictly when you voluntarily opt in to Firebase Crashlytics crash reporting. The App works 100% offline.</li>
+        </ul>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="section-num">4</span> No Ads, No Accounts &amp; No Data Sharing</h3>
+        <p>
+          Triumphus is ad-free and contains no third-party advertising SDKs or behavioral trackers.
+          No account registration is required. We never sell, rent, or share user data with third parties.
+        </p>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="section-num">5</span> Children's Privacy</h3>
+        <p>
+          Triumphus does not knowingly collect personal information from children or any other users.
+        </p>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="section-num">6</span> Changes to This Policy</h3>
+        <p>
+          If optional features (such as optional in-app purchases via Google Play Billing) are introduced in future
+          releases, this Privacy Policy will be updated transparently prior to rollout.
+        </p>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="section-num">7</span> Contact Us</h3>
+        <p>
+          If you have any questions or requests regarding this Privacy Policy, please contact us at
+          <a href="mailto:support@triumphus.app">support@triumphus.app</a>.
+        </p>
+      </section>
+    </article>
+
+    <!-- ================= TURKISH CONTENT ================= -->
+    <article id="content-tr" class="hidden">
+      <section class="hero-card">
+        <div class="pill">%100 Çevrimdışı ve Reklamsız</div>
+        <h2>Gizlilik Politikası</h2>
+        <p class="effective-date">Yürürlük Tarihi: 28 Aralık 2026 &nbsp;•&nbsp; Geliştirici: Sezermind (İbrahim Sezer)</p>
+        <p style="color: var(--text-med);">
+          <strong>Triumphus</strong> ("Uygulama") müzik çalara hoş geldiniz. Müzik arşiviniz yalnızca size aittir.
+          Bu Gizlilik Politikası; uygulamanın yerel ses dosyalarını, cihaz içi tercihlerinizi ve isteğe bağlı çökme
+          tanılama kayıtlarını nasıl işlediğini şeffaf biçimde açıklar.
+        </p>
+
+        <div class="summary-grid">
+          <div class="summary-item">
+            <strong>Yalnızca Yerel Oynatma</strong>
+            <p>Müzik dosyalarınız, çalma listeleriniz ve dinleme geçmişiniz cihazınızdan dışarı çıkmaz.</p>
+          </div>
+          <div class="summary-item">
+            <strong>Reklam ve Takip Yok</strong>
+            <p>Reklam SDK’sı, kullanıcı profilleme veya hesap oluşturma zorunluluğu yoktur.</p>
+          </div>
+          <div class="summary-item">
+            <strong>İsteğe Bağlı Çökme Kaydı</strong>
+            <p>Anonim çökme raporlaması varsayılan olarak kapalıdır ve Ayarlar’dan kontrol edilir.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="section-num">1</span> Yerel Ses ve Depolama Erişimi</h3>
+        <p>Triumphus, gizlilik öncelikli ve tamamen çevrimdışı çalışacak şekilde tasarlanmıştır:</p>
+        <ul>
+          <li><strong>Yerel Müzik Keşfi:</strong> Android’de yalnızca müziklerinizi bulmak, düzenlemek ve oynatmak için Android MediaStore üzerinden yerel ses dosyalarına erişilir. Masaüstü sürümde ise yalnızca sizin seçtiğiniz müzik klasörleri taranır.</li>
+          <li><strong>Dosya Bazlı Açık Onay (Düzenleme ve Silme):</strong> Android 11 ve üzeri cihazlarda etiket/şarkı sözü düzenlerken veya bir dosyayı silerken sistem düzeyinde dosya bazlı onay istenir (<code>MediaStore.createWriteRequest</code> ve <code>MediaStore.createDeleteRequest</code>).</li>
+          <li><strong>Yalnızca Cihaz İçi Veritabanı:</strong> Özel çalma listeleriniz, favorileriniz, dinleme geçmişiniz (Son Çalınanlar / En Çok Dinlenenler), ekolayzır profilleriniz, son kalınan saniye, kütüphane filtreleriniz ve dil ayarlarınız yalnızca cihazınızdaki yerel SQLite veritabanında tutulur ve <strong>hiçbir</strong> sunucuya yüklenmez.</li>
+        </ul>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="section-num">2</span> İsteğe Bağlı Çökme Raporları (Opt-In)</h3>
+        <ul>
+          <li>Anonim çökme raporlaması (mobilde <strong>Firebase Crashlytics</strong>) <strong>varsayılan olarak kapalıdır</strong>.</li>
+          <li>İstediğiniz zaman <strong>Ayarlar &rarr; Gizlilik ve Yasal &rarr; Çökme Raporları</strong> bölümünden açabilir veya kapatabilirsiniz.</li>
+          <li>Yalnızca açıkça etkinleştirdiğinizde, hataları gidermek amacıyla şifreli HTTPS/TLS bağlantısı üzerinden teknik tanılama verileri (hata yığın izi, cihaz modeli, işletim sistemi ve uygulama sürümü) gönderilir.</li>
+          <li>Kişisel verileriniz, hesap bilgileriniz, dosya adlarınız veya müzik kitaplığınız kesinlikle toplanmaz.</li>
+        </ul>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="section-num">3</span> Kullanılan İzinler ve Amaçları</h3>
+        <ul>
+          <li><strong>Ses / Medya Erişimi (<code>READ_MEDIA_AUDIO</code> / eski <code>READ_EXTERNAL_STORAGE</code>):</strong> Cihazınızdaki müzik dosyalarını bulup oynatmak için gereklidir.</li>
+          <li><strong>Bildirimler ve Arka Plan Medya Servisi (<code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):</strong> Ekran kilitliyken veya başka uygulamalardayken kesintisiz müzik oynatma; bildirim, kilit ekranı, ana ekran widget’ı ve Android Auto kontrollerini sunmak için gereklidir.</li>
+          <li><strong>İnternet (<code>INTERNET</code>):</strong> Yalnızca isteğe bağlı Firebase Crashlytics çökme raporlamasını açtığınızda kullanılır. Uygulama %100 çevrimdışı çalışır.</li>
+        </ul>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="section-num">4</span> Reklam, Hesap ve Veri Paylaşımı Yok</h3>
+        <p>
+          Triumphus reklamsızdır; üçüncü taraf reklam SDK’sı veya davranışsal takip aracı barındırmaz.
+          Hesap kaydı gerekmez. Kullanıcı verileri üçüncü taraflara satılmaz veya paylaşılmaz.
+        </p>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="section-num">5</span> Çocukların Gizliliği</h3>
+        <p>
+          Triumphus, çocuklardan veya herhangi bir kullanıcıdan bilerek kişisel bilgi toplamaz.
+        </p>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="section-num">6</span> Politika Güncellemeleri</h3>
+        <p>
+          Gelecek sürümlerde isteğe bağlı özellikler (örneğin Google Play Billing üzerinden isteğe bağlı uygulama içi satın alımlar)
+          eklendiğinde bu Gizlilik Politikası yayından önce şeffaf şekilde güncellenecektir.
+        </p>
+      </section>
+
+      <section class="section-card">
+        <h3><span class="section-num">7</span> İletişim</h3>
+        <p>
+          Bu Gizlilik Politikası ile ilgili soru ve talepleriniz için
+          <a href="mailto:support@triumphus.app">support@triumphus.app</a> adresinden bize ulaşabilirsiniz.
+        </p>
+      </section>
+    </article>
+
+    <footer class="footer">
+      &copy; 2026 Triumphus Music Player &nbsp;•&nbsp; Sezermind
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      var isTr = lang === 'tr';
+      document.getElementById('content-en').classList.toggle('hidden', isTr);
+      document.getElementById('content-tr').classList.toggle('hidden', !isTr);
+      document.getElementById('btn-en').classList.toggle('active', !isTr);
+      document.getElementById('btn-tr').classList.toggle('active', isTr);
+      document.documentElement.lang = isTr ? 'tr' : 'en';
+    }
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      if (params.get('lang') === 'tr') setLang('tr');
+    })();
+  </script>
+</body>
+</html>
